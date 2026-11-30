@@ -1,0 +1,37 @@
+
+# Capability Enum
+
+The capabilities of an EVSE.
+
+## Enumeration
+
+`CapabilityEnum`
+
+## Fields
+
+| Name |
+|  --- |
+| `CHARGINGPROFILECAPABLE` |
+| `CHARGINGPREFERENCESCAPABLE` |
+| `CHIPCARDSUPPORT` |
+| `CONTACTLESSCARDSUPPORT` |
+| `CREDITCARDPAYABLE` |
+| `DEBITCARDPAYABLE` |
+| `PEDTERMINAL` |
+| `REMOTESTARTSTOPCAPABLE` |
+| `RESERVABLE` |
+| `RFIDREADER` |
+| `STARTSESSIONCONNECTORREQUIRED` |
+| `TOKENGROUPCAPABLE` |
+| `UNLOCKCAPABLE` |
+| `ISO151182PLUGANDCHARGE` |
+| `ISO1511820PLUGANDCHARGE` |
+
+## Example
+
+```ts
+import { CapabilityEnum } from 'vmsp-sdk';
+
+const capability = CapabilityEnum.DEBITCARDPAYABLE;
+```
+
